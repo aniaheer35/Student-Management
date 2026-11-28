@@ -490,8 +490,6 @@ Verified **3/3 Vitest tests passing** and clean `tsc -b && vite build` productio
 
 ## Additional Documentation
 
-- [docs/LEARNING-GUIDE.md](docs/LEARNING-GUIDE.md) — Beginner-friendly Hinglish guide + 7 complete execution flows
-- [docs/VIVA-QUESTIONS.md](docs/VIVA-QUESTIONS.md) — 55 project-specific viva & interview questions
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — Detailed backend & security architecture
 - [docs/DATABASE-DESIGN.md](docs/DATABASE-DESIGN.md) — Flyway schema & Mermaid ER diagram
 - [docs/API-DOCUMENTATION.md](docs/API-DOCUMENTATION.md) — Complete REST endpoint catalog
