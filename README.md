@@ -495,12 +495,15 @@ Verified **3/3 Vitest tests passing** and clean `tsc -b && vite build` productio
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — Detailed backend & security architecture
 - [docs/DATABASE-DESIGN.md](docs/DATABASE-DESIGN.md) — Flyway schema & Mermaid ER diagram
 - [docs/API-DOCUMENTATION.md](docs/API-DOCUMENTATION.md) — Complete REST endpoint catalog
-- [docs/LAB-EXPERIMENTS.md](docs/LAB-EXPERIMENTS.md) & [docs/LAB-VERIFICATION.md](docs/LAB-VERIFICATION.md) — Lab 1–9 verification
+- [docs/LAB-EXPERIMENTS.md](docs/LAB-EXPERIMENTS.md), [docs/LAB-VERIFICATION.md](docs/LAB-VERIFICATION.md) & [docs/LAB-EXPERIMENTS-ORIGINAL-README.md](docs/LAB-EXPERIMENTS-ORIGINAL-README.md) — Lab 1–9 verification & original lab report
 - [docs/SETUP-GUIDE.md](docs/SETUP-GUIDE.md), [docs/TESTING-GUIDE.md](docs/TESTING-GUIDE.md), [docs/SECURITY.md](docs/SECURITY.md)
 
 ---
 
 ## Author
 
-**Anil Kumar** (`ucs067` / `anilkumar67`)  
-GitHub: [https://github.com/aniaheer35/Student-Management](https://github.com/aniaheer35/Student-Management)
+- **Name:** Anil Kumar Aheer (`ucs067` / `aniaheer35`)
+- **Roll Number:** `12411067`
+- **Institute:** Indian Institute of Information Technology, Sonipat
+- **Course:** Enterprise Java Lab-Experiment (Experiments 1–9 + CampusFlow Full-Stack Upgrade)
+- **GitHub:** [https://github.com/aniaheer35/Student-Management](https://github.com/aniaheer35/Student-Management)
